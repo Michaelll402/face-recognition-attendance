@@ -1,0 +1,12 @@
+# Ignore virtual environments
+.venv/
+fresh_env/
+fresh_envpython/
+
+# Ignore cache and temp files
+__pycache__/
+*.pyc
+
+# Ignore large dataset backups if needed
+*.zip
+*.rar
